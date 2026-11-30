@@ -3,3 +3,5 @@
 /.classpath
 /.project
 /logs/
+# PDF-y generowane przez testy
+/HTMLTemplate*.pdf

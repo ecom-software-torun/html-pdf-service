@@ -1,13 +1,13 @@
 package org.farrukh.mirza.pdf.test.converter;
 
 import org.farrukh.mirza.pdf.service.StringEscapeHelpers;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import java.util.HashMap;
 import java.util.Map;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertNull;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
 
 
 public class StringEscapeHelpersTest {

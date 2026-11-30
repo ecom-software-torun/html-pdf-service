@@ -29,18 +29,15 @@ import org.farrukh.mirza.pdf.spi.Converter;
 import org.farrukh.mirza.pdf.spi.TemplateDataTransformer;
 import org.farrukh.mirza.pdf.spi.TestDataProvider;
 import org.farrukh.mirza.pdf.test.Application;
-import org.junit.Test;
-import org.junit.runner.RunWith;
+import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
 
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.util.List;
 
-@RunWith(SpringJUnit4ClassRunner.class)
 @SpringBootTest(classes = Application.class)
 public class TemplateTransformationTest {
 
